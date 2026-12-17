@@ -10,7 +10,7 @@ Then, the model was extended to include the orally administered prodrug dabigatr
 
 The respective contributions of CES1 and CES2 were informed by data from the RE-LY trial ([Paré 2013](#main-references)), reporting that patients carrying 2 minor CES1 alleles (modeled as complete loss of CES1 activity) show a 28% reduction of their total dabigatran plasma concentration trough values (dabigatran + dabigatran glucuronide). 
 
-While the original model considered data of 2 different clinical DDI studies (rifampicin-mediated P-gp induction ([Härtter 2012](#main-references)) and clarithromycin-mediated P-gp inhibition ([Delavenne 2012](#main-references))), data of 7 further clinical DDI trials were included for the model update, adding P-gp inhibition by rifampicin (n=2), itraconazole (n=1), verapamil (n=1), and additional clarithromycin studies (n=3). 
+Furthermore, the data of one clinical DDI study investigating the effect of rifampicin-mediated P-gp induction on the pharmacokinetics of dabigatran ([Härtter 2012](#main-references) was included to provide additional information on the impact of P-gp on dabigatran PK. 
 
 Unknown parameters were identified using the PK‑Sim® Parameter Identification module. Model evaluation included comparison of predicted versus observed concentration–time profiles, goodness-of-fit plots, and geometric mean fold error (GMFE) analysis.
 
